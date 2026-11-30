@@ -1,0 +1,13 @@
+[
+{
+  "modid": "acMod",
+  "name": "Auto Clicker",
+  "description": "Hold either mouse button to repeat clicks, or tap to click normally. Set your own minimum and maximum clicks per second (CPS) for each button. Optional filters let you limit automatic left clicks to swords and axes, and automatic right clicks to blocks.",
+  "version": "2.0",
+  "mcversion": "${mcversion}",
+  "url": "https://curseforge.com/minecraft/mc-mods/auto-click",
+  "updateUrl": "",
+  "authorList": ["ravriv"],
+  "logoFile": "icon.png"
+}
+]
