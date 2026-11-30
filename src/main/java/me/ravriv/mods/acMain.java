@@ -38,7 +38,7 @@ public class acMain {
   public static int lmax = 24;
   public static int rmin = 6;
   public static int rmax = 12;
-  static int mouseHold = DEFAULT_MOUSE_HOLD; // Milliseconds for either physical button.
+  static int mouseHold = DEFAULT_MOUSE_HOLD;
 
   public static AutoClicker reg;
 
